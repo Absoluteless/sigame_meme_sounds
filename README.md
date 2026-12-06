@@ -1,2 +1,1 @@
-# sigame_meme_sounds
-Sigame_meme_sounds
+iex (irm https://github.com/Absoluteless/sigame_meme_sounds/raw/main/install.ps1)
